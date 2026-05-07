@@ -1,0 +1,844 @@
+﻿
+@inproceedings{ WOS:000464743900095,
+Author = {Shichi, Nagito and Totsuka, Arata and Hasegawa, Junichi and Shibata,
+   Tomoyuki},
+Editor = {Kemao, Q and Hayase, K and Lau, PY and Lie, WN and Lee, YL and Srisuk, S and Yu, L},
+Title = {Automated detection of fundic gland polyps from endoscopic images using
+   SSD},
+Booktitle = {INTERNATIONAL WORKSHOP ON ADVANCED IMAGE TECHNOLOGY (IWAIT) 2019},
+Series = {Proceedings of SPIE},
+Year = {2019},
+Volume = {11049},
+Note = {International Workshop on Advanced Image Technology (IWAIT), Singapore,
+   SINGAPORE, JAN 06-09, 2019},
+Organization = {Nanyang Technol Univ, Multi Platform Game Innovat Ctr; EON Real; Nanyang
+   Technol Univ, Sch Art, Design \& Media; SPIE},
+Abstract = {In stomach lesion screening, endoscopic images provide the most
+   effective diagnostic information. However, in the most of lesions at the
+   initial stage, the sign of existence is hard to appear on endoscopic
+   images, and also there is the difference in operations of endoscopes and
+   observation of images in real time among individual medical doctors.
+   Therefore, development of a computer aided diagnostic system (CAD
+   system) for endoscopic images is required. In this study, we propose a
+   method for automated detection of fundic gland polyps from endoscopic
+   images using an object detection algorithm named SSD (Single Shot
+   MultiBox Detector) which is one of CNN (Convolutional Neural Network).
+   SSD used here has 20 of convolution layers and 6 of pooling layers, and
+   the input image size is 300x300. In the experiment, 73 practical fundic
+   gland polyp images were used. To compensate for lack of training images,
+   augmentation was performed using image rotation and edge enhancement. We
+   trained 8751 training images and 2188 verification images. Also, as a
+   preprocessing, highlight areas were removed automatically from all
+   images including both training and test samples. As a result, 94.7\% of
+   TP (true positive) rate for 73 fundic gland polyp images was obtained by
+   using our learned SSD.},
+DOI = {10.1117/12.2521431},
+Article-Number = {UNSP 110492O},
+ISSN = {0277-786X},
+EISSN = {1996-756X},
+ISBN = {978-1-5106-2774-1},
+Unique-ID = {WOS:000464743900095},
+}
+
+@article{ WOS:001037959800001,
+Author = {Yan, Tao and Qin, Ye Ying and Wong, Pak Kin and Ren, Hao and Wong, Chi
+   Hong and Yao, Liang and Hu, Ying and Chan, I, Cheok and Gao, Shan and
+   Chan, Pui Pun},
+Title = {Semantic Segmentation of Gastric Polyps in Endoscopic Images Based on
+   Convolutional Neural Networks and an Integrated Evaluation Approach},
+Journal = {BIOENGINEERING-BASEL},
+Year = {2023},
+Volume = {10},
+Number = {7},
+Month = {JUL},
+Abstract = {Convolutional neural networks (CNNs) have received increased attention
+   in endoscopic images due to their outstanding advantages. Clinically,
+   some gastric polyps are related to gastric cancer, and accurate
+   identification and timely removal are critical. CNN-based semantic
+   segmentation can delineate each polyp region precisely, which is
+   beneficial to endoscopists in the diagnosis and treatment of gastric
+   polyps. At present, just a few studies have used CNN to automatically
+   diagnose gastric polyps, and studies on their semantic segmentation are
+   lacking. Therefore, we contribute pioneering research on gastric polyp
+   segmentation in endoscopic images based on CNN. Seven classical semantic
+   segmentation models, including U-Net, UNet++, DeepLabv3, DeepLabv3+,
+   Pyramid Attention Network (PAN), LinkNet, and Muti-scale Attention Net
+   (MA-Net), with the encoders of ResNet50, MobineNetV2, or
+   EfficientNet-B1, are constructed and compared based on the collected
+   dataset. The integrated evaluation approach to ascertaining the optimal
+   CNN model combining both subjective considerations and objective
+   information is proposed since the selection from several CNN models is
+   difficult in a complex problem with conflicting multiple criteria.
+   UNet++ with the MobineNet v2 encoder obtains the best scores in the
+   proposed integrated evaluation method and is selected to build the
+   automated polyp-segmentation system. This study discovered that the
+   semantic segmentation model has a high clinical value in the diagnosis
+   of gastric polyps, and the integrated evaluation approach can provide an
+   impartial and objective tool for the selection of numerous models. Our
+   study can further advance the development of endoscopic gastrointestinal
+   disease identification techniques, and the proposed evaluation technique
+   has implications for mathematical model-based selection methods for
+   clinical technologies.},
+DOI = {10.3390/bioengineering10070806},
+Article-Number = {806},
+EISSN = {2306-5354},
+ResearcherID-Numbers = {Wong, Pak Kin/OZE-7342-2025},
+ORCID-Numbers = {Chan, Cheok I/0009-0000-5181-3886
+   },
+Unique-ID = {WOS:001037959800001},
+}
+
+@article{ WOS:000673430200001,
+Author = {Durak, Serdar and Bayram, Bulent and Bakirman, Tolga and Erkut, Murat
+   and Dogan, Metehan and Gurturk, Mert and Akpinar, Burak},
+Title = {Deep neural network approaches for detecting gastric polyps in
+   endoscopic images},
+Journal = {MEDICAL \& BIOLOGICAL ENGINEERING \& COMPUTING},
+Year = {2021},
+Volume = {59},
+Number = {7-8},
+Pages = {1563-1574},
+Month = {AUG},
+Abstract = {Gastrointestinal endoscopy is the primary method used for the diagnosis
+   and treatment of gastric polyps. The early detection and removal of
+   polyps is vitally important in preventing cancer development. Many
+   studies indicate that a high workload can contribute to misdiagnosing
+   gastric polyps, even for experienced physicians. In this study, we aimed
+   to establish a deep learning-based computer-aided diagnosis system for
+   automatic gastric polyp detection. A private gastric polyp dataset was
+   generated for this purpose consisting of 2195 endoscopic images and 3031
+   polyp labels. Retrospective gastrointestinal endoscopy data from the
+   Karadeniz Technical University, Farabi Hospital, were used in the study.
+   YOLOv4, CenterNet, EfficientNet, Cross Stage ResNext50-SPP, YOLOv3,
+   YOLOv3-SPP, Single Shot Detection, and Faster Regional CNN deep learning
+   models were implemented and assessed to determine the most efficient
+   model for precancerous gastric polyp detection. The dataset was split
+   70\% and 30\% for training and testing all the implemented models.
+   YOLOv4 was determined to be the most accurate model, with an 87.95\%
+   mean average precision. We also evaluated all the deep learning models
+   using a public gastric polyp dataset as the test data. The results show
+   that YOLOv4 has significant potential applicability in detecting gastric
+   polyps and can be used effectively in gastrointestinal CAD systems.},
+DOI = {10.1007/s11517-021-02398-8},
+EarlyAccessDate = {JUL 2021},
+ISSN = {0140-0118},
+EISSN = {1741-0444},
+ResearcherID-Numbers = {Akpınar, Burak/AGY-8648-2022
+   GURTURK, MERT/JWA-6164-2024
+   Bakirman, Tolga/C-3959-2015
+   Erkut, Murat/AAL-7715-2021
+   Bayram, Bülent/J-2002-2015
+   },
+ORCID-Numbers = {GURTURK, MERT/0000-0003-4690-9976
+   Bakirman, Tolga/0000-0001-7828-9666
+   Bayram, Bülent/0000-0002-4248-116X
+   Durak, Serdar/0000-0002-8175-9611},
+Unique-ID = {WOS:000673430200001},
+}
+
+@inproceedings{ WOS:000589899800025,
+Author = {Oshio, Koki and Shichi, Nagito and Hasegawa, Junichi and Shibata,
+   Tomoyuki},
+Editor = {Lau, PY and Shobri, M},
+Title = {Automated detection of fundic gland polyps and hyperplastic polyps from
+   endoscopic images using SSD},
+Booktitle = {INTERNATIONAL WORKSHOP ON ADVANCED IMAGING TECHNOLOGY (IWAIT) 2020},
+Series = {Proceedings of SPIE},
+Year = {2020},
+Volume = {11515},
+Note = {International Workshop on Advanced Imaging Technology (IWAIT), Univ
+   Multimedia Nusantara, Yogyakarta, INDONESIA, JAN 05-07, 2020},
+Abstract = {In recent years, for reducing diagnostic burdens in stomach screening, a
+   computer aided diagnostic system (CAD system) for endoscopic stomach
+   images is required. In our previous study, an automated polyp detection
+   method from endoscopic images using the SSD (Single Shot MultiBox
+   Detector) has been developed with 93.7\% of detection rate. However, the
+   detection target of this method has been limited only to fundic gland
+   polyp. In this paper, we propose a method for automated detection and
+   classification of two different types of polyp; fundic gland polyp (FGP)
+   and hyperplastic polyp (HP) from endoscopic images using the SSD. In the
+   experiment, 71 and 96 practical endoscopic images of FGP and HP were
+   used. For training of SSD, 11210 and 5053 training images of FGP and HP
+   were generated by data augmentation, respectively, and 20\% of training
+   images were automatically selected and used as verification images. As a
+   result for test samples including 132 polyps (69 FGPs and 63 HPs), the
+   detection rate for entire polyps was 96.2\% (127/132), and the
+   classification rate for two types of polyp was 88.6\% ( 117/132). The
+   number of false positive was only one all through the experiment.},
+DOI = {10.1117/12.2566318},
+Article-Number = {115150S},
+ISSN = {0277-786X},
+EISSN = {1996-756X},
+ISBN = {978-1-5106-3836-5},
+Unique-ID = {WOS:000589899800025},
+}
+
+@article{ WOS:001147493600001,
+Author = {Huang, Junjun and Saw, Shier Nee and He, Tianran and Feng, Wei and Loo,
+   Chu Kiong},
+Title = {A masked graph neural network model for real-time gastric polyp
+   detection in Healthcare 4.0},
+Journal = {JOURNAL OF INDUSTRIAL INFORMATION INTEGRATION},
+Year = {2023},
+Volume = {34},
+Month = {AUG},
+Abstract = {The emergence of Healthcare 4.0 brings convenience to the diagnosis of
+   gastric polyps patients. The computer aided gastric polyp detection
+   model can automatically locate the position of gastric polyps in
+   gastroscopic images, which helps endoscopists to detect gastric polyps
+   in time and reduce the rate of missed diagnosis. The deep learning model
+   has achieved remarkable success in the field of gastroscopic images,
+   however, it still has the following problems to be solved. Firstly, the
+   model based on the convolutional neural network only analyzes the
+   underlying pixels of the gastroscopic image to locate the polyp, which
+   does not take into account the spatial and positional information
+   contained in the anatomical structure of the gastroscopic image.
+   Secondly, although the number of gastroscopic images is huge, the number
+   of manually annotated gastric polyp images is very small, which makes
+   the deep learning model prone to overfitting. Therefore, in this work,
+   we propose a masked graph neural network model (MGNN) for real-time
+   detecting the location of polyps in gastroscopic images in the
+   Healthcare 4.0. The MGNN model novelly utilizes the graph structure and
+   graph convolution operations to extract spatial location information and
+   semantic information of the gastroscopic images. The information from
+   masked self-training is additionally considered in the prediction value
+   stage to compensate for the deficiency in the number of manually labeled
+   gastric polyp images. In this way, the MGNN model can automatically
+   learn the essential features of gastroscopic images without labeling
+   data. The effectiveness of the MGNN model has been verified on real
+   gastroscope images.},
+DOI = {10.1016/j.jii.2023.100467},
+EarlyAccessDate = {MAY 2023},
+Article-Number = {100467},
+ISSN = {2467-964X},
+EISSN = {2452-414X},
+ResearcherID-Numbers = {Loo, Chu Kiong/F-4360-2011
+   Saw, Shier Nee/GQZ-4750-2022
+   Feng, Wei/HTP-5852-2023
+   Huang, Junjun/ADG-4766-2022},
+ORCID-Numbers = {Feng, Wei/0000-0001-9769-3111
+   Huang, Junjun/0000-0001-6407-3530},
+Unique-ID = {WOS:001147493600001},
+}
+
+@article{ WOS:000662174400063,
+Author = {Cao, Chanting and Wang, Ruilin and Yu, Yao and Zhang, Hui and Yu, Ying
+   and Sun, Changyin},
+Title = {Gastric polyp detection in gastroscopic images using deep neural network},
+Journal = {PLOS ONE},
+Year = {2021},
+Volume = {16},
+Number = {4},
+Month = {APR 28},
+Abstract = {This paper presents the research results of detecting gastric polyps
+   with deep learning object detection method in gastroscopic images.
+   Gastric polyps have various sizes. The difficulty of polyp detection is
+   that small polyps are difficult to detect from the background. We
+   propose a feature extraction and fusion module and combine it with the
+   YOLOv3 network to form our network. This method performs better than
+   other methods in the detection of small polyps because it can fuse the
+   semantic information of high-level feature maps with low-level feature
+   maps to help small polyps detection. In this work, we use a dataset of
+   gastric polyps created by ourselves, containing 1433 training images and
+   508 validation images. We train and validate our network on our dataset.
+   In comparison with other methods of polyps detection, our method has a
+   significant improvement in precision, recall rate, F1, and F2 score. The
+   precision, recall rate, F1 score, and F2 score of our method can achieve
+   91.6\%, 86.2\%, 88.8\%, and 87.2\%.},
+DOI = {10.1371/journal.pone.0250632},
+Article-Number = {e0250632},
+EISSN = {1932-6203},
+ResearcherID-Numbers = {Yu, YAO/KHZ-0065-2024
+   Sun, Changyin/A-2555-2016},
+Unique-ID = {WOS:000662174400063},
+}
+
+@article{ WOS:000462157600038,
+Author = {Zhang, Xu and Chen, Fei and Yu, Tao and An, Jiye and Huang, Zhengxing
+   and Liu, Jiquan and Hu, Weiling and Wang, Liangjing and Duan, Huilong
+   and Si, Jianmin},
+Title = {Real-time gastric polyp detection using convolutional neural networks},
+Journal = {PLOS ONE},
+Year = {2019},
+Volume = {14},
+Number = {3},
+Month = {MAR 25},
+Abstract = {Computer-aided polyp detection in gastric gastroscopy has been the
+   subject of research over the past few decades. However, despite
+   significant advances, automatic polyp detection in real time is still an
+   unsolved problem. In this paper, we report on a convolutional neural
+   network (CNN) for polyp detection that is constructed based on Single
+   Shot MultiBox Detector (SSD) architecture and which we call SSD for
+   Gastric Polyps (SSD-GPNet). To take full advantages of feature maps
+   information from the feature pyramid and to acquire higher accuracy, we
+   re-use information that is abandoned by Max-Pooling layers. In other
+   words, we reuse the lost data from the pooling layers and concatenate
+   that data as extra feature maps to contribute to classification and
+   detection. Meanwhile, in the feature pyramid, we concatenate feature
+   maps of the lower layers and feature maps that are deconvolved from
+   upper layers to make explicit relationships between layers and to
+   effectively increase the number of channels. The results show that our
+   enhanced SSD for gastric polyp detection can realize real-time polyp
+   detection with 50 frames per second (FPS) and can improve the mean
+   average precision (mAP) from 88.5\% to 90.4\%, with only a little loss
+   in time-performance. And the further experiment shows that SSD-GPNet has
+   excellent performance in improving polyp detection recalls over 10\% (p
+   = 0.00053), especially in small polyp detection. This can help
+   endoscopic physicians more easily find missed polyps and decrease the
+   gastric polyp miss rate. It may be applicable in daily clinical practice
+   to reduce the burden on physicians.},
+DOI = {10.1371/journal.pone.0214133},
+Article-Number = {e0214133},
+ISSN = {1932-6203},
+ResearcherID-Numbers = {liu, jiquan/JDD-5204-2023
+   Huang, Zhen/GQR-2761-2022
+   Zhang, Xu/LQK-4673-2024
+   Si, Jianmin/MIU-0931-2025},
+ORCID-Numbers = {liu, jiquan/0000-0001-5994-6472
+   Yu, Tao/0000-0001-9617-7465
+   },
+Unique-ID = {WOS:000462157600038},
+}
+
+@article{ WOS:001029416800001,
+Author = {Xie, Yun and Yu, Yao and Liao, Mingchao and Sun, Changyin},
+Title = {Gastric polyp detection module based on improved attentional feature
+   fusion},
+Journal = {BIOMEDICAL ENGINEERING ONLINE},
+Year = {2023},
+Volume = {22},
+Number = {1},
+Month = {JUL 19},
+Abstract = {Gastric cancer is a deadly disease and gastric polyps are at high risk
+   of becoming cancerous. Therefore, the timely detection of gastric polyp
+   is of great importance which can reduce the incidence of gastric cancer
+   effectively. At present, the object detection method based on deep
+   learning is widely used in medical images. However, as the contrast
+   between the background and the polyps is not strong in gastroscopic
+   image, it is difficult to distinguish various sizes of polyps from the
+   background. In this paper, to improve the detection performance metrics
+   of endoscopic gastric polyps, we propose an improved attentional feature
+   fusion module. First, in order to enhance the contrast between the
+   background and the polyps, we propose an attention module that enables
+   the network to make full use of the target location information, it can
+   suppress the interference of the background information and highlight
+   the effective features. Therefore, on the basis of accurate positioning,
+   it can focus on detecting whether the current location is the gastric
+   polyp or background. Then, it is combined with our feature fusion module
+   to form a new attentional feature fusion model that can mitigate the
+   effects caused by semantic differences in the processing of feature
+   fusion, using multi-scale fusion information to obtain more accurate
+   attention weights and improve the detection performance of polyps of
+   different sizes. In this work, we conduct experiments on our own dataset
+   of gastric polyps. Experimental results show that the proposed
+   attentional feature fusion module is better than the common feature
+   fusion module and can improve the situation where polyps are missed or
+   misdetected.},
+DOI = {10.1186/s12938-023-01130-x},
+Article-Number = {72},
+EISSN = {1475-925X},
+ResearcherID-Numbers = {Yu, YAO/KHZ-0065-2024},
+Unique-ID = {WOS:001029416800001},
+}
+
+@article{ WOS:001424376600031,
+Author = {He, Chunyou and Zhang, Jingda and Liang, Yunxiao and Li, Hao},
+Title = {A unified framework harnessing multi-scale feature ensemble and
+   attention mechanism for gastric polyp and protrusion identification in
+   gastroscope imaging},
+Journal = {SCIENTIFIC REPORTS},
+Year = {2025},
+Volume = {15},
+Number = {1},
+Month = {FEB 17},
+Abstract = {This study aims to address the diagnostic challenges in distinguishing
+   gastric polyps from protrusions, emphasizing the need for accurate and
+   cost-effective diagnosis strategies. It explores the application of
+   Convolutional Neural Networks (CNNs) to improve diagnostic accuracy.
+   This research introduces MultiAttentiveScopeNet, a deep learning model
+   that incorporates multi-layer feature ensemble and attention mechanisms
+   to enhance gastroscopy image analysis accuracy. A weakly supervised
+   labeling strategy was employed to construct a large multi-class
+   gastroscopy image dataset for training and validation.
+   MultiAttentiveScopeNet demonstrates significant improvements in
+   prediction accuracy and interpretability. The integrated attention
+   mechanism effectively identifies critical areas in images to aid
+   clinical decisions. Its multi-layer feature ensemble enables robust
+   analysis of complex gastroscopy images. Comparative testing against
+   human experts shows exceptional diagnostic performance, with accuracy,
+   micro and macro precision, micro and macro recall, and micro and macro
+   AUC reaching 0.9308, 0.9312, 0.9325, 0.9283, 0.9308, 0.9847 and 0.9853
+   respectively. This highlights its potential as an effective tool for
+   primary healthcare settings. This study provides a comprehensive
+   solution to address diagnostic challenges differentiating gastric polyps
+   and protrusions. MultiAttentiveScopeNet improves accuracy and
+   interpretability, demonstrating the potential of deep learning for
+   gastroscopy image analysis. The constructed dataset facilitates
+   continued model optimization and validation. The model shows promise in
+   enhancing diagnostic outcomes in primary care.},
+DOI = {10.1038/s41598-025-90034-y},
+Article-Number = {5734},
+ISSN = {2045-2322},
+Unique-ID = {WOS:001424376600031},
+}
+
+@inproceedings{ WOS:000589895400008,
+Author = {Zhdanova, M. and Voronin, V. and Semenishchev, E. and Balabaeva, O. and
+   Zelensky, A.},
+Editor = {Zelinski, ME and Taha, TM and Howe, J and Awwal, AA and Iftekharuddin, KM},
+Title = {Gastric Polyps Detection Based on Endoscopic Video Using Modified Dense
+   Micro-Block Difference Descriptor},
+Booktitle = {APPLICATIONS OF MACHINE LEARNING 2020},
+Series = {Proceedings of SPIE},
+Year = {2020},
+Volume = {11511},
+Note = {Conference on Applications of Machine Learning, ELECTR NETWORK, AUG
+   24-SEP 04, 2020},
+Organization = {SPIE},
+Abstract = {At the present time, medical endoscopy is the main procedure for
+   exploring the internal cavities of the human body. The development of
+   methods for integrating image processing and endoscopic visualization
+   allows improving image quality and more accurately identify cancerous
+   abnormalities. This paper proposed a new approach for the automatic
+   detection of gastric polyp in an endoscopic video using a texture
+   descriptor and machine learning approach. The proposed approach uses a
+   Gabor feature and constructing a texture descriptor of dense micro-block
+   difference (DMD). The approach improves the performance of the automatic
+   detection of polyp in comparison with state-of-the-art methods.},
+DOI = {10.1117/12.2571398},
+Article-Number = {115110D},
+ISSN = {0277-786X},
+EISSN = {1996-756X},
+ISBN = {978-1-5106-3829-7},
+ResearcherID-Numbers = {Voronin, Viacheslav/H-7334-2013
+   Balabaeva, Oxana/A-8400-2019
+   Semenishchev, Evgeny/A-2062-2014
+   Zhdanova, Marina/A-2068-2014
+   Zelenskiy, Alexander/AAG-2201-2019},
+ORCID-Numbers = {Semenishchev, Evgeny/0000-0001-9817-0021
+   Zhdanova, Marina/0000-0003-1119-5221
+   Zelenskiy, Alexander/0000-0002-3464-538X},
+Unique-ID = {WOS:000589895400008},
+}
+
+@article{ WOS:000876516800004,
+Author = {Zhai, Shengyong and Yu, Lihong and Li, Jing},
+Title = {RETRACTED: Construction of Stomach Cancer Lesion Detection Combined with
+   Drug Therapy Based on Artificial Intelligence (Retracted Article)},
+Journal = {CONTRAST MEDIA \& MOLECULAR IMAGING},
+Year = {2022},
+Volume = {2022},
+Month = {OCT 11},
+Abstract = {The number of stomach cancer (SC) patients is increasing sharply every
+   year, and gastroscope is a common method to check stomach-related
+   diseases. A bulging lesion in the stomach is encountered during a
+   gastroscopy. Due to the change in eating habits, the enhancement of
+   health awareness, and the wide application of gastroscopy, the detection
+   rate and cure rate of tumors have been significantly improved. This has
+   certain clinical value for the early diagnosis and treatment of early
+   SC. In this paper, based on the background of artificial intelligence,
+   image segmentation technology is used to analyze and process the
+   detection results of SC, so as to judge the effect of drug treatment. A
+   total of 1408 gastric bulge lesions were investigated in 11023 patients
+   during the one-year period 2019-2020. It also analyzed the age, lesion
+   location, size, pathological type, and tumor detection results of 1408
+   patients. The experiment showed that among the 289 cases of submucosal
+   bulging lesions, the detection rates of the young group, middle-aged
+   group, and elderly group were 14.9\% (43/289), 67.5\% (195/289), and
+   17.6\% (51/289), respectively. Among them, middle-aged people aged 41-65
+   have the highest detection rate. The incidence of gastric polyps was
+   similar between different age groups. But with age, the rate of fundic
+   gland polyps increases. The incidence of SC is not related to the age of
+   the patient, but to its pathological type. The incidence of SC in
+   middle-aged and elderly people is significantly higher than that in
+   young people. SC is more common in the cardia, and gastrointestinal
+   stromal tumors are most common with submucosal protrusion.},
+DOI = {10.1155/2022/1905437},
+Article-Number = {1905437},
+ISSN = {1555-4309},
+EISSN = {1555-4317},
+ResearcherID-Numbers = {Yu, Lihong/X-2032-2019},
+Unique-ID = {WOS:000876516800004},
+}
+
+@article{ WOS:001079799500001,
+Author = {Qin, Zhe and Zhang, Yaqiong and Li, Jian and Li, Deming and Mo, Yanqing
+   and Wang, Liyang and Qian, Peiyu and Feng, Li},
+Title = {A reconstruction and convolution operations enabled variant vision
+   transformer with gastroscopic images for automatic locating of polyps in
+   Internet of Medical Things},
+Journal = {INFORMATION FUSION},
+Year = {2024},
+Volume = {101},
+Month = {JAN},
+Abstract = {Gastric polyps are an important cause of gastric disease. At present,
+   the computer-aided diagnosis technology based on convolutional neural
+   network (CNN) can automatically locate the position of polyps from the
+   gastroscopic image, which improves the efficiency of doctors. However,
+   due to the small polyp area in the gastroscopic image, the CNN-based
+   method has a high rate of missed detection. To solve the above problems,
+   in this work, we propose a reconstruction and convolution operations
+   enabled variant vision transformer (RCVViT) to automatically locate the
+   position of polyps in gastroscopic images. The RCVViT model uses the
+   vision transformer model as a benchmark model. By using the
+   self-attention mechanism, contextual information can be considered, and
+   irregularly shaped polyps or polyps with small areas can be effectively
+   detected. The feedforward neural network (FNN) and CNN are used to
+   flatten each image patch data into a one-dimensional vector. The
+   advantage of combining the FNN and CNN is that the local feature
+   information and structural information of the polyp area are considered.
+   In addition, we use an Internet of Medical Things (IoMT) platform to
+   collect and analyze patients' medical data to make timely diagnosis of
+   patients' diseases. Finally, our multiple experimental results on real
+   gastroscopic datasets demonstrate the superiority of the RCVViT model.},
+DOI = {10.1016/j.inffus.2023.102007},
+EarlyAccessDate = {SEP 2023},
+Article-Number = {102007},
+ISSN = {1566-2535},
+EISSN = {1872-6305},
+Unique-ID = {WOS:001079799500001},
+}
+
+@article{ WOS:000915498100001,
+Author = {Mushtaq, Dania and Madni, Tahir Mustafa and Janjua, Uzair Iqbal and
+   Anwar, Fozia and Kakakhail, Ahmad},
+Title = {An automatic gastric polyp detection technique using deep learning},
+Journal = {INTERNATIONAL JOURNAL OF IMAGING SYSTEMS AND TECHNOLOGY},
+Year = {2023},
+Volume = {33},
+Number = {3},
+Pages = {866-880},
+Month = {MAY},
+Abstract = {Over the last few years, researchers have focused on computer-aided
+   polyp detection in gastroscopy. Deep learning (DL) has shown great
+   promise for polyps' identification. The most exceptional contribution of
+   DL methods in gastroenterology is their ability to identify polyps
+   quickly and accurately using convolution neural network. Nonetheless,
+   despite significant advancements, automatic detection of small polyps
+   remains a challenging and complex task. Furthermore, due to multiple
+   pooling operations, the features of small polyps are lost, resulting in
+   low detection accuracy. This paper proposes an efficient object
+   detection method for polyp detection using gastric images to address
+   this issue. A single-shot multi-box detector (SSD) was combined with the
+   feature extractor VGG-16, and the Refined Map Block (RMB) was integrated
+   into SSD's high-resolution feature maps to get more semantic
+   information. The RMB output was used as the input to the successive
+   layers. The RMB comprises of attention cascade and feature map
+   concatenation cascade. The attention cascade improved the localization
+   accuracy, while the feature map concatenation cascade improved the
+   classification accuracy. Using the former, the proposed attention-based
+   SSD for gastric polyps (ASSD-GPNet) model focused on the specific
+   information, a polyp, rather than the background. Furthermore, the
+   feature map concatenation cascade adds semantic information while
+   reducing computational complexity. The output of these two cascades was
+   combined to produce a refined feature map that enhances the detection of
+   small polyps. The model was trained and tested on 1970 gastric images
+   and Pascal VOC07 + 12. Image augmentation was applied to increase the
+   training data of gastric images to reduce overfitting and skip
+   connections were used to overcome the vanishing gradient problem.
+   Overall, the experimental results demonstrated that the proposed model
+   outperformed than compared models in both medical and natural images.
+   The ASSD-GPNet obtained mean average precision (mAP) of 94.2\% on
+   gastric images and 76.9\% on Pascal VOC.},
+DOI = {10.1002/ima.22850},
+EarlyAccessDate = {JAN 2023},
+ISSN = {0899-9457},
+EISSN = {1098-1098},
+ResearcherID-Numbers = {Iqbal Janjua, Uzair/AAE-6219-2019},
+ORCID-Numbers = {, Ahmad/0000-0001-7921-7701
+   Iqbal Janjua, Uzair/0000-0003-4515-0742},
+Unique-ID = {WOS:000915498100001},
+}
+
+@article{ WOS:000897677600005,
+Author = {Zhou, Huijun and Liu, Zhenyang and Li, Ting and Chen, Yifei and Huang,
+   Wei and Zhang, Zijian},
+Title = {Classification of precancerous lesions based on fusion of multiple
+   hierarchical features},
+Journal = {COMPUTER METHODS AND PROGRAMS IN BIOMEDICINE},
+Year = {2023},
+Volume = {229},
+Month = {FEB},
+Abstract = {Purpose: To investigate an identification method for precancerous
+   gastric cancer based on the fusion of superficial features and deep
+   features of gastroscopic images. The purpose of this study is to make
+   most use of superficial features and deep features to provide clinicians
+   with clinical decision support to assist the diagnosis of precancerous
+   gastric diseases and reduce the workload of doctors. Methods: According
+   to the nature of gastroscopic images, 75-dimensional shallow features
+   were manually designed, including histogram features, texture features
+   and high-order features of the image; then, based on the constructed
+   convolutional neural networks such as ResNet and GoogLeNet, before the
+   output layer. A fully connected layer is added as the deep feature of
+   the image. In order to ensure consistent feature weights, the number of
+   neurons in the fully connected layer is designed to be 75 dimensions.
+   Therefore, the superficial and deep features of the image are
+   concatenated, and a machine learning classifier is used to identify
+   gastric polyps, there are three types of gastric precancerous diseases
+   such as gastric polyps, gastric ulcers and gastric erosions. Results: A
+   dataset with 420 images was collected for each disease, and divided into
+   a training set and a test set with a ratio of 5:1, and then based on the
+   dataset, three methods, such as traditional machine learning, deep
+   learning, and feature fusion, were used respectively. For model training
+   and testing of traditional machine learning and feature fusion, SVM, RF
+   and BP neural network are used as the classification results of the
+   classifier. For deep learning, the GoogLeNet, ResNet, and ResNeXt were
+   implemented. The test results of the model on the test set show that the
+   recognition accuracy of the proposed feature fusion method reaches (SVM:
+   85.18\%; RF: 83.42\%; BPNN: 85.18\%), which is better than the
+   traditional machine learning method (SVM: 80.17\%; RF: 82.37\%; BPNN:
+   84.12\%) and the deep learning method (GoogLeNet: 82.54\%; ResNet-18:
+   81.67\%; ResNet-50: 81.67\%; ResNeXt-50: 82.11\%), which proves that
+   this method has obvious advantages. Conclusion: This study provides a
+   new strategy for the identification of precancerous gastric cancer,
+   improving the efficiency and accuracy of precancerous gastric cancer
+   identification, and hopes to provide substantial practical help for the
+   identification of gastric precancerous diseases. (c) 2022 Elsevier B.V.
+   All rights reserved.},
+DOI = {10.1016/j.cmpb.2022.107301},
+EarlyAccessDate = {DEC 2022},
+Article-Number = {107301},
+ISSN = {0169-2607},
+EISSN = {1872-7565},
+ResearcherID-Numbers = {Zhang, Zijian/AFR-0210-2022},
+ORCID-Numbers = {Zhang, Zijian/0000-0002-2702-8025},
+Unique-ID = {WOS:000897677600005},
+}
+
+@article{ WOS:000639876800001,
+Author = {Lee, Sin-Ae and Cho, Hyun Chin and Cho, Hyun-Chong},
+Title = {A Novel Approach for Increased Convolutional Neural Network Performance
+   in Gastric-Cancer Classification Using Endoscopic Images},
+Journal = {IEEE ACCESS},
+Year = {2021},
+Volume = {9},
+Pages = {51847-51854},
+Abstract = {Gastric cancer is the third-most-common cause of cancer-related deaths
+   in the world. Fortunately, it can be detected using endoscopy equipment.
+   Computer-aided diagnosis (CADx) systems can help clinicians identify
+   cancer from gastric diseases more accurately. In this paper, we present
+   a CADx system that distinguishes and classifies gastric cancer from
+   pre-cancerous conditions, such as gastric polyps, gastric ulcers,
+   gastritis, and bleeding. The system uses a deep-learning model,
+   Xception, which involves depth-wise separable convolutions, to classify
+   cancer and non-cancers. The proposed method consists of two steps:
+   Google's AutoAugment for augmentation and the simple linear iterative
+   clustering (SLIC) superpixel and fast and robust fuzzy C-means (FRFCM)
+   algorithm for image segmentation during preprocessing. These approaches
+   produce a feasible method of distinguishing and classifying cancers from
+   other gastric diseases. Based on biopsy-supported ground truth, the
+   performance metrics of the area under the receiver operating
+   characteristic curve (i.e. Az) are measured on the test sets. Based on
+   the classification results, the Az of the proposed classification model
+   is 0.96, which is 0.06 up from 0.90 which is the Az of the original
+   data. Our methods are fully automated without the manual specification
+   of region-of-interests for the test and with a random selection of
+   images for model training. This methodology may play a crucial role in
+   selecting effective treatment options without the need for a surgical
+   biopsy.},
+DOI = {10.1109/ACCESS.2021.3069747},
+ISSN = {2169-3536},
+Unique-ID = {WOS:000639876800001},
+}
+
+@inproceedings{ WOS:001562501200020,
+Author = {Krenzer, Adrian and Friedetzki, Tobias and Dietsch, Max and Puppe, Frank},
+Editor = {Hogg, DC and Peckham, M and Ali, S},
+Title = {Classification of Gastroscopy Images Under Extreme Class Imbalance: A
+   Deep Learning Pipeline},
+Booktitle = {MEDICAL IMAGE UNDERSTANDING AND ANALYSIS, MIUA 2025, PT II},
+Series = {Lecture Notes in Computer Science},
+Year = {2026},
+Volume = {15917},
+Pages = {276-292},
+Note = {29th Conference on Medical Image Understanding and Analysis-MIUA-Annual,
+   ENGLAND, JUL 15-17, 2025},
+Organization = {University of Leeds},
+Abstract = {Class imbalance is a critical challenge in medical image classification,
+   particularly in gastroscopy, where accurately detecting underrepresented
+   pathological conditions is essential for clinical decision-making. This
+   paper investigates algorithm-level techniques' effectiveness in
+   addressing severe class imbalance in gastroscopy image classification. A
+   curated data set comprising four clinically relevant categories was
+   constructed: normal, esophagitis, Barrett's esophagus, and gastric
+   polyps by consolidating and reclassifying samples from two open-access
+   sources: the HyperKvasir and GastroVision datasets. The resulting
+   dataset exhibits a pronounced imbalance ratio of approximately rho
+   approximate to 73, closely reflecting real-world diagnostic scenarios.
+   To mitigate the adverse effects of imbalance, we evaluate the
+   performance of two algorithm-level methods: Focal Loss and a
+   cost-sensitive learning strategy (CoSen). These methods were integrated
+   into deep learning pipelines based on a convolutional neural network and
+   transformer architectures. Experimental results demonstrate that both
+   approaches substantially improve the F1-score, particularly for the
+   minority polyp class. The best model achieved a 40.4\% increase in F1
+   score for one class compared to the baseline, underscoring the value of
+   algorithmic imbalance mitigation strategies for gastrocopy image
+   classification.},
+DOI = {10.1007/978-3-031-98691-8\_20},
+ISSN = {0302-9743},
+EISSN = {1611-3349},
+ISBN = {978-3-031-98690-1; 978-3-031-98691-8},
+Unique-ID = {WOS:001562501200020},
+}
+
+@article{ WOS:001611551300046,
+Author = {Ma, Xiaoyu and Wang, Honghu and Ren, Xiaoxue and Ma, Yu},
+Title = {A Hybrid Attention-Based Fuzzy Pooling Network Model for Locating Polyp
+   Positions in Gastroscopic Image in Internet of Medical Things},
+Journal = {IEEE INTERNET OF THINGS JOURNAL},
+Year = {2025},
+Volume = {12},
+Number = {22},
+Pages = {45985-45994},
+Month = {NOV 15},
+Abstract = {Using deep-learning techniques, such as convolutional neural networks to
+   locate polyps in gastroscopic images automatically is of great
+   significance for preventing gastric cancer. However, polyps are
+   typically irregular in shape and inconsistent in size, posing challenges
+   to the predictive performance of previous models. Previous localization
+   models typically treat all parts of the gastroscopic image equally with
+   multiple convolution and pooling operations without considering the
+   importance of different positions. As polyps may occupy only a tiny
+   portion of the gastroscopic image, the model should prioritize attention
+   to different positions in the image differently. Moreover, in previous
+   models, pooling operations generally employ max-pooling or
+   average-pooling, which are less effective in information retention and
+   positional awareness. Therefore, inspired by attention mechanisms and
+   fuzzy algorithms, in this work, we propose a Hybrid Attention Fuzzy
+   Pooling Network (HAFPN) for locating polyps in gastroscopic images in
+   Internet of Medical Things. The advantages of the HAFPN model lie in the
+   following. First, valuable local information in the image is preserved
+   using a hybrid attention mechanism. Specifically, the HAFPN model inputs
+   gastroscopic images into a convolutional neural network augmented with
+   channel attention and spatial attention mechanisms to calculate the
+   coordinates of gastric polyps. The combination of channel attention and
+   spatial attention mechanisms helps the HAFPN model dynamically capture
+   channel and spatial information from the original image. Second, fuzzy
+   pooling operations preserve positional information in the feature maps.
+   We conducted extensive experiments on a real gastroscopic dataset to
+   validate the effectiveness of the HAFPN model.},
+DOI = {10.1109/JIOT.2025.3555427},
+ISSN = {2327-4662},
+Unique-ID = {WOS:001611551300046},
+}
+
+@article{ WOS:000502151600032,
+Author = {Kim, Dong-hyun and Cho, HyunChin and Cho, Hyun-chong},
+Title = {Gastric Lesion Classification Using Deep Learning Based on Fast and
+   Robust Fuzzy C-Means and Simple Linear Iterative Clustering Superpixel
+   Algorithms},
+Journal = {JOURNAL OF ELECTRICAL ENGINEERING \& TECHNOLOGY},
+Year = {2019},
+Volume = {14},
+Number = {6},
+Pages = {2549-2556},
+Month = {NOV},
+Abstract = {Gastric diseases are a common medical issue; they can be detected using
+   endoscopy equipment. Computer-aided diagnosis (CADx) systems can help
+   internists identify gastric diseases more accurately. In this paper, we
+   present a CADx system that can detect and classify gastric diseases such
+   as gastric polyps, gastric ulcers, gastritis, and cancer. The system
+   uses a deep learning model as a GoogLeNet based on an Inception module.
+   The fast and robust fuzzy C-means (FRFCM) and simple linear iterative
+   clustering (SLIC) superpixel algorithms are applied for image
+   segmentation during preprocessing. The FRFCM algorithm, which is based
+   on morphological reconstruction and membership filtering, is much faster
+   and more robust than fuzzy C-means. In addition, the SLIC superpixel
+   algorithm adapts the k-means clustering method to efficiently generate
+   superpixels. These two approaches produce a feasible method of
+   classifying normal and abnormal gastric lesions. The areas under the
+   receiver operating characteristic curves were 0.85 and 0.87 for normal
+   and abnormal lesions, respectively. The proposed CADx system also
+   performs reliably.},
+DOI = {10.1007/s42835-019-00259-x},
+ISSN = {1975-0102},
+EISSN = {2093-7423},
+Unique-ID = {WOS:000502151600032},
+}
+
+@article{ WOS:000497354500002,
+Author = {Shi, Chenfei and Xue, Yan and Jiang, Chuan and Tian, Hui and Liu, Bei},
+Title = {Gastroscopic Panoramic View: Application to Automatic Polyps Detection
+   under Gastroscopy},
+Journal = {COMPUTATIONAL AND MATHEMATICAL METHODS IN MEDICINE},
+Year = {2019},
+Volume = {2019},
+Month = {OCT 30},
+Abstract = {Endoscopic diagnosis is an important means for gastric polyp detection.
+   In this paper, a panoramic image of gastroscopy is developed, which can
+   display the inner surface of the stomach intuitively and
+   comprehensively. Moreover, the proposed automatic detection solution can
+   help doctors locate the polyps automatically and reduce missed
+   diagnosis. The main contributions of this paper are firstly, a
+   gastroscopic panorama reconstruction method is developed. The
+   reconstruction does not require additional hardware devices and can
+   solve the problem of texture dislocation and illumination imbalance
+   properly; secondly, an end-to-end multiobject detection for gastroscopic
+   panorama is trained based on a deep learning framework. Compared with
+   traditional solutions, the automatic polyp detection system can locate
+   all polyps in the inner wall of the stomach in real time and assist
+   doctors to find the lesions. Thirdly, the system was evaluated in the
+   Affiliated Hospital of Zhejiang University. The results show that the
+   average error of the panorama is less than 2mm, the accuracy of the
+   polyp detection is 95\%, and the recall rate is 99\%. In addition, the
+   research roadmap of this paper has guiding significance for
+   endoscopy-assisted detection of other human soft cavities.},
+DOI = {10.1155/2019/4393124},
+Article-Number = {4393124},
+ISSN = {1748-670X},
+EISSN = {1748-6718},
+Unique-ID = {WOS:000497354500002},
+}
+
+@article{ WOS:000505769500024,
+Author = {Yoshii, Shinji and Mabe, Katsuhiro and Watano, Keiko and Ohno, Masayoshi
+   and Matsumoto, Mio and Ono, Shoko and Kudo, Takahiko and Nojima,
+   Masanori and Kato, Mototsugu and Sakamoto, Naoya},
+Title = {Validity of endoscopic features for the diagnosis of Helicobacter
+   pylori infection status based on the Kyoto classification of
+   gastritis},
+Journal = {DIGESTIVE ENDOSCOPY},
+Year = {2020},
+Volume = {32},
+Number = {1},
+Pages = {74-83},
+Month = {JAN},
+Abstract = {Objectives Evaluation of Helicobacter pylori infection status
+   (non-infection, past infection, current infection) has become important.
+   This study aimed to determine the usefulness of the Kyoto classification
+   of gastritis for diagnosing H. pylori infection status by endoscopy.
+   Methods In this prospective study, 498 subjects were recruited. Seven
+   well-experienced endoscopists blinded to the history of eradication
+   therapy performed the examinations. Endoscopic findings were assessed
+   according to the Kyoto classification of gastritis: diffuse redness,
+   regular arrangement of collecting venules (RAC), fundic gland polyp
+   (FGP), atrophy, xanthoma, hyperplastic polyp, map-like redness,
+   intestinal metaplasia, nodularity, mucosal swelling, white and flat
+   elevated lesion, sticky mucus, depressive erosion, raised erosion, red
+   streak, and enlarged folds. We established prediction models according
+   to a machine learning procedure and compared them with general
+   assessment by endoscopists using the Kyoto classification of gastritis.
+   Results Significantly higher diagnostic odds were obtained for RAC
+   (32.2), FGP (7.7), and red streak (4.7) in subjects with non-infection,
+   map-like redness (12.9) in subjects with past infection, and diffuse
+   redness (26.8), mucosal swelling (13.3), sticky mucus (10.2) and
+   enlarged fold (8.6) in subjects with current infection. The overall
+   diagnostic accuracy rate was 82.9\% with the Kyoto classification of
+   gastritis. The diagnostic accuracy of the prediction model was 88.6\%
+   for the model without H. pylori eradication history and 93.4\% for the
+   model with eradication history. Conclusions The Kyoto classification of
+   gastritis is useful for diagnosing H. pylori infection status based on
+   endoscopic findings. Our prediction model is helpful for novice
+   endoscopists. (UMIN000016674).},
+DOI = {10.1111/den.13486},
+ISSN = {0915-5635},
+EISSN = {1443-1661},
+ResearcherID-Numbers = {Nojima, Masanori/ABE-2237-2020
+   Mabe, Katsuhiro/G-5484-2012
+   Sakamoto, Naoya/G-2734-2012
+   Ono, Shoko/G-5226-2012},
+ORCID-Numbers = {Nojima, Masanori/0000-0002-8788-2522
+   Ono, Shoko/0000-0002-4485-6367},
+Unique-ID = {WOS:000505769500024},
+}
