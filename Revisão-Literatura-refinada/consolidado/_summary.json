@@ -1,0 +1,205 @@
+{
+  "totais": {
+    "bruto_total": 1004,
+    "incluidos": 717,
+    "excluidos": 32,
+    "duplicatas": 255,
+    "revisao_manual": 0,
+    "apos_dedup": 749
+  },
+  "por_base_string": [
+    {
+      "base": "IEEE",
+      "string_id": "S1",
+      "titulo": "IEEE S1 — String principal: IA/DL em imagens de endoscopia digestiva alta",
+      "registros_documento": 61,
+      "registros_bibtex": 61,
+      "incluidos": 42,
+      "excluidos": 3,
+      "duplicatas": 16,
+      "revisao_manual": 0
+    },
+    {
+      "base": "IEEE",
+      "string_id": "S2",
+      "titulo": "IEEE S2 — String focada em deep learning/CNN para endoscopia alta",
+      "registros_documento": 25,
+      "registros_bibtex": 25,
+      "incluidos": 0,
+      "excluidos": 0,
+      "duplicatas": 25,
+      "revisao_manual": 0
+    },
+    {
+      "base": "IEEE",
+      "string_id": "S3",
+      "titulo": "IEEE S3 — Lesões e alterações gástricas analisadas por IA",
+      "registros_documento": 25,
+      "registros_bibtex": 25,
+      "incluidos": 7,
+      "excluidos": 0,
+      "duplicatas": 18,
+      "revisao_manual": 0
+    },
+    {
+      "base": "IEEE",
+      "string_id": "S4",
+      "titulo": "IEEE S4 — Pólipos gástricos em endoscopia com IA",
+      "registros_documento": 8,
+      "registros_bibtex": 8,
+      "incluidos": 6,
+      "excluidos": 0,
+      "duplicatas": 2,
+      "revisao_manual": 0
+    },
+    {
+      "base": "IEEE",
+      "string_id": "S5",
+      "titulo": "IEEE S5 — IA aplicada à endoscopia com dados brasileiros / latino-americanos",
+      "registros_documento": 18,
+      "registros_bibtex": 18,
+      "incluidos": 7,
+      "excluidos": 11,
+      "duplicatas": 0,
+      "revisao_manual": 0
+    },
+    {
+      "base": "IEEE",
+      "string_id": "S6",
+      "titulo": "IEEE S6 — Datasets brasileiros/latino-americanos de endoscopia",
+      "registros_documento": 9,
+      "registros_bibtex": 9,
+      "incluidos": 0,
+      "excluidos": 0,
+      "duplicatas": 9,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Scopus",
+      "string_id": "S1",
+      "titulo": "Scopus S1 — String principal: IA/DL em imagens de endoscopia digestiva alta",
+      "registros_documento": 109,
+      "registros_bibtex": 109,
+      "incluidos": 103,
+      "excluidos": 0,
+      "duplicatas": 6,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Scopus",
+      "string_id": "S2",
+      "titulo": "Scopus S2 — Lesões e alterações gástricas por IA",
+      "registros_documento": 294,
+      "registros_bibtex": 294,
+      "incluidos": 289,
+      "excluidos": 1,
+      "duplicatas": 4,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Scopus",
+      "string_id": "S3",
+      "titulo": "Scopus S3 — Pólipos gástricos em endoscopia com IA",
+      "registros_documento": 60,
+      "registros_bibtex": 60,
+      "incluidos": 34,
+      "excluidos": 1,
+      "duplicatas": 25,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Scopus",
+      "string_id": "S4",
+      "titulo": "Scopus S4 — IA em endoscopia com dados brasileiros / latino-americanos",
+      "registros_documento": 8,
+      "registros_bibtex": 8,
+      "incluidos": 3,
+      "excluidos": 5,
+      "duplicatas": 0,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Scopus",
+      "string_id": "S5",
+      "titulo": "Scopus S5 — Datasets brasileiros/latino-americanos de endoscopia",
+      "registros_documento": 1,
+      "registros_bibtex": 1,
+      "incluidos": 0,
+      "excluidos": 0,
+      "duplicatas": 1,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Web of Science",
+      "string_id": "S1",
+      "titulo": "WoS S1 — String principal: IA/DL em imagens de endoscopia digestiva alta",
+      "registros_documento": 200,
+      "registros_bibtex": 200,
+      "incluidos": 134,
+      "excluidos": 4,
+      "duplicatas": 62,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Web of Science",
+      "string_id": "S2",
+      "titulo": "WoS S2 — Lesões e alterações gástricas por IA",
+      "registros_documento": 144,
+      "registros_bibtex": 144,
+      "incluidos": 74,
+      "excluidos": 5,
+      "duplicatas": 65,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Web of Science",
+      "string_id": "S3",
+      "titulo": "WoS S3 — Pólipos gástricos em endoscopia com IA",
+      "registros_documento": 20,
+      "registros_bibtex": 20,
+      "incluidos": 6,
+      "excluidos": 0,
+      "duplicatas": 14,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Web of Science",
+      "string_id": "S4",
+      "titulo": "WoS S4 — IA em endoscopia com dados brasileiros / latino-americanos",
+      "registros_documento": 4,
+      "registros_bibtex": 4,
+      "incluidos": 1,
+      "excluidos": 2,
+      "duplicatas": 1,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Web of Science",
+      "string_id": "S5",
+      "titulo": "WoS S5 — Dataset brasileiro/latino-americano de endoscopia",
+      "registros_documento": 1,
+      "registros_bibtex": 1,
+      "incluidos": 0,
+      "excluidos": 0,
+      "duplicatas": 1,
+      "revisao_manual": 0
+    },
+    {
+      "base": "Web of Science",
+      "string_id": "S6",
+      "titulo": "WoS S6 — Datasets de endoscopia gástrica (qualquer origem)",
+      "registros_documento": 17,
+      "registros_bibtex": 17,
+      "incluidos": 11,
+      "excluidos": 0,
+      "duplicatas": 6,
+      "revisao_manual": 0
+    }
+  ],
+  "triagem_manual_aplicada": {
+    "decisoes_aplicadas": 35,
+    "promovidos_incluidos": 0,
+    "promovidos_excluidos": 0,
+    "ainda_em_manual_review": 0
+  }
+}

@@ -1,0 +1,18 @@
+base,string_id,titulo_interpretativo_string,registros_documento,registros_bibtex,incluidos,excluidos,duplicatas,revisao_manual
+IEEE,S1,IEEE S1 — String principal: IA/DL em imagens de endoscopia digestiva alta,61,61,42,3,16,0
+IEEE,S2,IEEE S2 — String focada em deep learning/CNN para endoscopia alta,25,25,0,0,25,0
+IEEE,S3,IEEE S3 — Lesões e alterações gástricas analisadas por IA,25,25,7,0,18,0
+IEEE,S4,IEEE S4 — Pólipos gástricos em endoscopia com IA,8,8,6,0,2,0
+IEEE,S5,IEEE S5 — IA aplicada à endoscopia com dados brasileiros / latino-americanos,18,18,7,11,0,0
+IEEE,S6,IEEE S6 — Datasets brasileiros/latino-americanos de endoscopia,9,9,0,0,9,0
+Scopus,S1,Scopus S1 — String principal: IA/DL em imagens de endoscopia digestiva alta,109,109,103,0,6,0
+Scopus,S2,Scopus S2 — Lesões e alterações gástricas por IA,294,294,289,1,4,0
+Scopus,S3,Scopus S3 — Pólipos gástricos em endoscopia com IA,60,60,34,1,25,0
+Scopus,S4,Scopus S4 — IA em endoscopia com dados brasileiros / latino-americanos,8,8,3,5,0,0
+Scopus,S5,Scopus S5 — Datasets brasileiros/latino-americanos de endoscopia,1,1,0,0,1,0
+Web of Science,S1,WoS S1 — String principal: IA/DL em imagens de endoscopia digestiva alta,200,200,134,4,62,0
+Web of Science,S2,WoS S2 — Lesões e alterações gástricas por IA,144,144,74,5,65,0
+Web of Science,S3,WoS S3 — Pólipos gástricos em endoscopia com IA,20,20,6,0,14,0
+Web of Science,S4,WoS S4 — IA em endoscopia com dados brasileiros / latino-americanos,4,4,1,2,1,0
+Web of Science,S5,WoS S5 — Dataset brasileiro/latino-americano de endoscopia,1,1,0,0,1,0
+Web of Science,S6,WoS S6 — Datasets de endoscopia gástrica (qualquer origem),17,17,11,0,6,0
